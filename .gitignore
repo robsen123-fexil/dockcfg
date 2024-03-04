@@ -1,0 +1,12 @@
+target/
+build/*
+!/build/wsl_build.sh
+*.class
+*.jar
+.DS_Store
+crash-*
+hs_err_pid*
+
+poc/
+**/poc/**
+guides/
